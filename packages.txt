@@ -1,0 +1,9 @@
+# Scoop packages list (format: package, optional description)
+# Lines or text starting with # are ignored
+
+brave, Navegador web basado en Chromium con bloqueo de anuncios
+firefox, Navegador web de codigo abierto
+gpg4win, Kleopatra y suite GnuPG para cifrado PGP
+blender, Modelado, renderizado y animacion 3D
+mpv, Reproductor multimedia ligero por terminal/GUI
+libreoffice, Suite ofimatica completa
